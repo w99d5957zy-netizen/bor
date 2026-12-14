@@ -1,0 +1,15 @@
+{
+  "source": "Synthetic interface example v1, SKILL.md §示例",
+  "encoding": "utf-8-sig", "delimiter": ",",
+  "key": ["sample","metric"], "fold": ["sample"], "trim": ["sample","metric"],
+  "compare": [], "collapse_equal": true,
+  "metric": "metric", "value": "value", "unit": "unit",
+  "metrics": {
+    "x": {
+      "ref": "Synthetic dictionary §x",
+      "target": "mg/L", "units": {"mg/L":"1","ug/L":"0.001","μg/L":"0.001"},
+      "missing": {"":"entry_missing","ND":"not_detected","<LOD":"below_limit"},
+      "tokens": {"−1":"-1"}, "min":"0", "max":"10"
+    }
+  }
+}

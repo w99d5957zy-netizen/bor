@@ -1,0 +1,11 @@
+sample,metric,value,unit
+ A1 ,x,0,mg/L
+a1,x,0.0,ug/L
+B,x,2.50E3,ug/L
+C,x,ND,mg/L
+D,x,<LOD,mg/L
+E,x,,mg/L
+F,x,11,mg/L
+G,x,1,mg/L
+G,x,2,mg/L
+H,x,3,ppm
